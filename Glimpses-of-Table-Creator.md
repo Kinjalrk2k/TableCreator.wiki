@@ -61,4 +61,6 @@ Most of the times, 2D arrays in C++ are printed row-wise, line-by-line. But usin
 
 **Note:** Only Integers and float-point double precision values as elements of 2D arrays can be printed.
 
+The following image depicts a float-point double precision 2D array been printed.
+
 ![Printing a 2D array of double](https://user-images.githubusercontent.com/34955854/41434482-815ac5ca-7039-11e8-9bc8-e607082625e2.png)
