@@ -11,7 +11,7 @@ These have been demonstrated below:
 These are just single lined borders throughout the table. All the cells are surrounded by single borders. This kind of bordering may be used for displaying a simple table. Look into the following image for better understanding. 
 
 **Note**: The column length has not been kept uniform here.
-![Standard Single Borders](https://user-images.githubusercontent.com/34955854/41427008-2368a150-7023-11e8-8054-c527b70f0ba3.png)
+![Standard Single Borders](https://user-images.githubusercontent.com/34955854/41429760-afe2c0e0-702b-11e8-8656-834977f104ae.png)
 **ASCII usage:** The following ASCII characters (in decimal representation), has been used to generate the above table
 
 179, 180, 191, 192, 193, 194, 195, 196, 197, 217 and 218
