@@ -55,3 +55,10 @@ The following image depicts data printed in a single column. More columns can be
 Calculating the column width manually may be tiresome. So a new function has been included to automatically calculate the column width to make the table look decent. When filling column-wise, the data set can be feed to the function the calculate the column width of that specific column. On the other hand, when filling row-wise, you can feed each data set of the rows, one-by-one into the function and calculate the required column width.
 
 **Note:** The column width is the size of the largest data in the set +2(for left and right margin)
+
+# Print a 2D Array
+Most of the times, 2D arrays in C++ are printed row-wise, line-by-line. But using Table Creator, you can draw borders between the elements of the 2D array. It is a dedicated package function(which actually evokes other functions inside it), which is easy to use. You just have to pass your 2D array into the function in order to print it. 
+
+**Note:** Only Integers and float-point double precision values as elements of 2D arrays can be printed.
+
+![Printing a 2D array of double](https://user-images.githubusercontent.com/34955854/41434482-815ac5ca-7039-11e8-9bc8-e607082625e2.png)
