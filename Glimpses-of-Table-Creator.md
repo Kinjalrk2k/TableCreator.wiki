@@ -50,3 +50,8 @@ The following image depicts data printed in a single row. More rows can be added
 The following image depicts data printed in a single column. More columns can be added easily. Also, a single data set can be printed on the desired column, by just specifying the colid.
 
 ![Column-wise printing](https://user-images.githubusercontent.com/34955854/41431346-436a2638-7030-11e8-9c1d-37d288e22515.png)
+
+# Column Width
+Calculating the column width manually may be tiresome. So a new function has been included to automatically calculate the column width to make the table look decent. When filling column-wise, the data set can be feed to the function the calculate the column width of that specific column. On the other hand, when filling row-wise, you can feed each data set of the rows, one-by-one into the function and calculate the required column width.
+
+**Note:** The column width is the size of the largest data in the set +2(for left and right margin)
