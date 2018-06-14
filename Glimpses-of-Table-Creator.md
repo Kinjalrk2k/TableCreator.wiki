@@ -38,14 +38,15 @@ These are just External double-lined borders throughout the table. That means al
 179, 180, 182, 186, 187, 188, 191, 192, 193, 194, 195, 196, 197, 199, 200, 201, 205, 207, 208 and 209
 
 # Printing Style
-Keeping in mind the ways to represent data, both printing row-wise and column-wise has been put up for making it useful over different kinds of data. However, it is advised to use only one style of printing for a definite table.
+Keeping in mind the ways to represent data, both printing row-wise and column-wise has been put up for making it useful over different kinds of data. However, it is advised to use only one style of printing for a definite table. Besides string values, It can even handle integer and float-point double precision values, as overloaded functions.
+
 
 ## Row-wise
-The following image depicts data printed in a single row. More rows can be added easily. Also a single data set can be printed on a desired row, by just specifying the rowid.
+The following image depicts data printed in a single row. More rows can be added easily. Also, a single data set can be printed on the desired row, by just specifying the rowid. 
 
 ![Row-wise printing](https://user-images.githubusercontent.com/34955854/41431167-c2e8233e-702f-11e8-9705-ae61246691be.png)
 
 ## Column-wise
-The following image depicts data printed in a single column. More columns can be added easily.Also a single data set can be printed on a desired column, by just specifying the colid.
+The following image depicts data printed in a single column. More columns can be added easily. Also, a single data set can be printed on the desired column, by just specifying the colid.
 
 ![Column-wise printing](https://user-images.githubusercontent.com/34955854/41431346-436a2638-7030-11e8-9c1d-37d288e22515.png)
