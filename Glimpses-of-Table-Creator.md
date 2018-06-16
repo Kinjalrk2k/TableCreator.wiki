@@ -86,3 +86,5 @@ An additional cover all around the table with two selectable border-style: Stand
 Small Blocks of data can be easily displayed and emphasized using this feature. It will also help to separate different parts of the data at an ease. Just with a border around the data will help it differentiate from the rest of the environment. Just like Table Cover, Data Blocks also displays a title above the first row(on the border) and is left aligned. The following image illustrates a poem written in a data bloack with a title.
 
 ![Data Blocks](https://user-images.githubusercontent.com/34955854/41496436-eb9997c0-715d-11e8-9f4b-f7027bbf60a6.png)
+
+[back to top](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#----)
