@@ -65,7 +65,7 @@ Calculating the column width manually may be tiresome. So a new function has bee
 **Note:** The column width is the size of the largest data in the set +2(for left and right margin)
 
 # Easy position Handling
-Position handling has been made easy. Now its no need to calculate the position each time a table is printed. Now the position which is used to specify the start of the table is modified and retured as the position just at the end of the table. This new kind of position handling will be useful as, it will help to print the next table(or any other data) at appropriate position after the table.
+Position handling has been made easy. Now its no need to calculate the position each time a table is printed. Now the position which is used to specify the start of the table is modified and returned as the position just at the end of the table. This new kind of position handling will be useful as it will help to print the next table(or any other data) at an appropriate position after the table.
 
 # Print a 2D Array
 Most of the times, 2D arrays in C++ are printed row-wise, line-by-line. But using Table Creator, you can draw borders between the elements of the 2D array. It is a dedicated package function(which actually evokes other functions inside it), which is easy to use. You just have to pass your 2D array into the function in order to print it. 
@@ -83,8 +83,6 @@ An additional cover all around the table with two selectable border-style: Stand
 
 
 # Data Blocks
-Small Blocks of data can be easily displayed and emphasized using this feature. It will also help to separate different parts of the data at an ease. Just with a border around the data will help it differentiate from the rest of the environment. Just like Table Cover, Data Blocks also displays a title above the first row(on the border) and is left aligned. The following image illustrates a poem written in a data bloack with a title.
+Small Blocks of data can be easily displayed and emphasized using this feature. It will also help to separate different parts of the data at an ease. Just with a border around the data will help it differentiate from the rest of the environment. Just like Table Cover, Data Blocks also displays a title above the first row(on the border) and is left aligned. The following image illustrates a poem written in a data block with a title.
 
 ![Data Blocks](https://user-images.githubusercontent.com/34955854/41496436-eb9997c0-715d-11e8-9f4b-f7027bbf60a6.png)
-
-[back to top](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#----)
