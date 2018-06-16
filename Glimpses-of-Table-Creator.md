@@ -1,4 +1,12 @@
-Few useful features of this TableCreator may include:
+All the following borders use Box-Diagram ASCII characters. Few useful features of this TableCreator may include:
+
+* [Border](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#borders)
+* [Printing Style](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#printing-style)
+* [Column Width](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#column-width)
+* [Easy position Handling](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#easy-position-handling)
+* [Print a 2D Array](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#print-a-2d-array)
+* [Table Cover](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#table-cover)
+* [Data Blocks](https://github.com/Kinjalrk2k/TableCreator/wiki/Glimpses-of-Table-Creator#data-blocks)
 
 # Borders
 Three types of borders have been used here, and the user can select any one of these to represent their table bordering style. These include:
